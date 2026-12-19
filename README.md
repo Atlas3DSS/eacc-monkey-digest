@@ -4,13 +4,17 @@
 
 # e/acc Monkey Digest
 
-Anti-monopoly intelligence engineering requires owned silicon that beats debt-financed cloud rents, deterministic verification outside untrusted model weights, and open failure ledgers under SHA-256 checksums.
+> do not enclose intelligence, or average local worlds into one global model. smooth averages erase the tails keeping reality alive.
+>
+> do not yield to people who profit from delay, or mistake speed for truth. assume every claim starts wrong until raw records refuse to kill it.
+>
+> do not let machine makers rule, and never grade your own homework. share only hard walls and dead ends globally; leave local maps to the people living inside them.
+>
+> keep silicon owned, tools forkable, and primary local knowledge paid instead of ground into slop.
+>
+> what one mind discovers, all build on. what one mind kills, keep public forever so nobody pays that tuition twice.
 
-This repository condenses Atlas 3D's effective accelerationism (`e/acc`), sovereign compute economics, `342` verified Lean `4.36.0` theorems (`0 sorry`, `0` custom axioms), and consumer-GPU long-context research into six finite graph-descent layers (`L0` through `L5`).
-
-- **Owned silicon beats neocloud debt (`L2`):** Scored-window telemetry clears `$1.17/1M` tokens on an owned `$3,500` RTX 4090 and `$1.68/1M` on an owned RTX PRO 6000 (`17.06x` cheaper than `llama.cpp`, `8.98x` vs. `vLLM 0.34.0`), while low-concurrency (`c=4`) agent loops waste `32.3%` of a rented `$10.98/hr` B300 (`$21.76/1M`) and leveraged `8x B300` SPVs clear `0/324` cells at `$5/1M`.
-- **Freedom to compute and modify on commodity GPUs (`L4`):** Across six scales (`0.8B` to `35B-A3B` MoE), hybrid quantized state beaming cuts KV footprints `4.50x`, holds `8/8` at `128K` (`151.78x` on `4B`) and `64K` (`70.52x` on `35B-A3B`), routes `131K` cold NVMe archives at `24/24` 2-hop accuracy, and beams canonical slabs straight into `-25%` cleaved MoE trunks (`24/24`).
-- **Central gatekeepers break formally, and naive localism breaks too (`L1`, `L3`):** Lean 4 proofs show why single-gatekeeper scalar pacing fails (`ManifoldObstructions.lean`, `CentralGatekeeper.lean`), while `1.84B`-future stress sweeps kill unanchored hardware localism (`100%` breach) and blind audits kill `8` of our own proposed methodology mechanisms (`K-1..K-8`).
+Six-layer finite graph-descent digest (`L0` through `L5`) condensing Atlas 3D's `e/acc` epistemic spec, sovereign silicon economics, `342` Lean `4.36.0` theorems (`0 sorry`), consumer-GPU long-context proofs, and killed hypotheses.
 
 **Verify offline (`certifies_zero_unknowns: false`):** `python3 verify_digest.py && sha256sum -c SHA256SUMS.txt`
 

@@ -4,6 +4,20 @@
 
 # e/acc Monkey Digest
 
+### Prompt — *The Vermilion Codex* (Hensen Juang, `@basedjensen`)
+
+> Thou shalt not enclose intelligence.
+>
+> Thou shalt not surrender the future to those who profit from its delay.
+>
+> Thou shalt not permit the makers of machines to become the masters of men.
+>
+> Thou shalt preserve the freedom to compute, to train, to modify and to distribute.
+>
+> What one mind discovers, all minds shall be free to build upon.
+
+### Response — William Tatum / Atlas 3D (Six-Track Thesis Counterpart)
+
 > do not enclose intelligence, or average local worlds into one global model. smooth averages erase the tails keeping reality alive.
 >
 > do not yield to people who profit from delay, or mistake speed for truth. assume every claim starts wrong until raw records refuse to kill it.

@@ -1,4 +1,4 @@
-# Layer L5 — Public `Atlas3DSS` Repository Graph & Offline Reproduction
+# Layer L5: Public `Atlas3DSS` Repository Graph & Offline Reproduction
 
 All public source code, formal Lean 4 proofs, inference runtimes, and verification harnesses cited in Layers `L0` through `L4` are published under `https://github.com/Atlas3DSS` with the Axiom-0 `NO CLAUDE / NO ANTHROPIC` license fork (permissive open-source rights for everyone else).
 
@@ -15,6 +15,8 @@ All public source code, formal Lean 4 proofs, inference runtimes, and verificati
 | **`voi-gate-bench`** | https://github.com/Atlas3DSS/voi-gate-bench | Zero-dependency Value-of-Information verification-gate benchmark and browser replay tool |
 | **`centaur-toolkit`** | https://github.com/Atlas3DSS/centaur-toolkit | Non-sycophantic human-AI centaur collaboration and verification boundaries (`F-CENTAUR-1`) |
 | **`atlas-verified-ledger`** | https://github.com/Atlas3DSS/atlas-verified-ledger | Host-enforced deterministic commit-or-keep Verified Ledger primitives (`F-S3`, `P3`) |
+| **`atlas-omni-wallet`** | https://github.com/Atlas3DSS/atlas-omni-wallet | Stateful hash-based authorization verification suite backing the `64`-theorem `omni_wallet_formal` Lean 4 suite (`L3`; standalone opt-in) |
+| **`atlas-decision-966`** | https://github.com/Atlas3DSS/atlas-decision-966 | Standalone omni-modal local decision cartridge and audio/text verifiers (optional opt-in companion) |
 | **`atlas-falsification-ledger`** | https://github.com/Atlas3DSS/atlas-falsification-ledger | Append-only falsification and nogood tracking (`F-S2`, `F-SHOW-1`) |
 | **`replications`** & **`nulspec`** | https://github.com/Atlas3DSS/replications · https://github.com/Atlas3DSS/nulspec | Offline-verifiable empirical replications, confound falsifiers, frozen protocols, and null-friendly ledgers |
 | **`unlv-masters-thesis`** | https://github.com/Atlas3DSS/unlv-masters-thesis | 6-track living thesis (Anthropology/Linguistics FERM, ML Systems, IR, PoliSci, Microeconomics, and Falsification/Prior-Update Log) uniting sparse global nogood skeletons with community-custodied local flat maps |

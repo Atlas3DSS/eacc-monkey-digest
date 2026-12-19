@@ -1,0 +1,82 @@
+{
+  "schema_version": "eacc-monkey-digest/v1",
+  "repository": "Atlas3DSS/eacc-monkey-digest",
+  "created_utc": "2026-12-19",
+  "certifies_zero_unknowns": false,
+  "author_not_auditor": true,
+  "no_claude_axiom0_block": true,
+  "summary_counts": {
+    "layers": 6,
+    "lean4_suites_verified": 16,
+    "lean4_theorems_verified": 342,
+    "lean4_sorry_count": 0,
+    "lean4_custom_axioms": 0,
+    "farm_audit_survivals": 6,
+    "farm_audit_kills_1x": 8,
+    "sovereign_dc_counties_modeled": 3127,
+    "sovereign_dc_adversarial_kills": 8,
+    "counterfactual_futures_swept": 1840000000,
+    "consumer_silicon_model_scales": 6
+  },
+  "attest_receipts_cited": [
+    "att-011d3670",
+    "att-32d524e6",
+    "att-a8bba773",
+    "att-ddc93f26",
+    "att-3bc946d4",
+    "att-9f19716f",
+    "att-fda8111b",
+    "att-ceeb1f32",
+    "att-5914014d",
+    "att-c44a4fe0",
+    "att-33b48ab7",
+    "att-d91bfe59"
+  ],
+  "layers": [
+    {
+      "id": "L0",
+      "title": "What We Cannot Say",
+      "path": "layers/L0_WHAT_WE_CANNOT_SAY.md",
+      "sha256": "1d418b1b0acf8b03f77340686365b79549f457bd798af3139cd36a94537406d0"
+    },
+    {
+      "id": "L1",
+      "title": "e/acc Epistemic Boundary Spec & FARM Blind Audit",
+      "path": "layers/L1_EACC_EPISTEMIC_BOUNDARY_SPEC.md",
+      "sha256": "1be428ee79d74a447261fa2ae36f5ee74e475f0bc9f860650e90f70924cabea5"
+    },
+    {
+      "id": "L2",
+      "title": "Sovereign Compute Economics & Live Silicon Audit",
+      "path": "layers/L2_SOVEREIGN_COMPUTE_ECONOMICS.md",
+      "sha256": "3af63b4e3232e3eef1ab58b4aa18fcad3c5e97e7e549038ede4b34bf80df828f"
+    },
+    {
+      "id": "L3",
+      "title": "Central Gatekeeper Obstructions, Fractal Governance & 342 Lean 4 Theorems",
+      "path": "layers/L3_FRACTAL_GOVERNANCE_AND_LEAN4.md",
+      "sha256": "c4b3c2d4ca958ffcc24c50596a13d96942ce10315053bf969b12feb53df0ff7d"
+    },
+    {
+      "id": "L4",
+      "title": "Consumer-Silicon Anti-Monopoly Proof Ladder",
+      "path": "layers/L4_CONSUMER_SILICON_PROOF_LADDER.md",
+      "sha256": "8a1d1f633cc418656ed302755bc4074b0892ef6e2b5c57ade0e3852beac50b3d"
+    },
+    {
+      "id": "L5",
+      "title": "Public Atlas3DSS Repository Graph & Offline Reproduction",
+      "path": "layers/L5_REPO_GRAPH_AND_REPRODUCTION.md",
+      "sha256": "8b29e5bb11aca4f1e76a86eb8fbfd1b2e279604c1fa4fc3fafa9c57d3e721740"
+    }
+  ],
+  "documents": [
+    {
+      "id": "EACC-V5",
+      "title": "e/acc Epistemic Boundary Specification v5 (Verbatim Public Copy)",
+      "path": "docs/EACC_FORMAL_STATEMENT_V5.md",
+      "sha256": "60bb0b2046bf986b4868ef25f3c8e13b34dc08c42046c85c987da18373ff3b1b"
+    }
+  ],
+  "sealed_holdouts_exposed": 0
+}

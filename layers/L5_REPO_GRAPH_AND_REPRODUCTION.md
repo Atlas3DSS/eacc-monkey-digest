@@ -17,6 +17,7 @@ All public source code, formal Lean 4 proofs, inference runtimes, and verificati
 | **`atlas-verified-ledger`** | https://github.com/Atlas3DSS/atlas-verified-ledger | Host-enforced deterministic commit-or-keep Verified Ledger primitives (`F-S3`, `P3`) |
 | **`atlas-falsification-ledger`** | https://github.com/Atlas3DSS/atlas-falsification-ledger | Append-only falsification and nogood tracking (`F-S2`, `F-SHOW-1`) |
 | **`replications`** & **`nulspec`** | https://github.com/Atlas3DSS/replications · https://github.com/Atlas3DSS/nulspec | Offline-verifiable empirical replications, confound falsifiers, frozen protocols, and null-friendly ledgers |
+| **`unlv-masters-thesis`** | https://github.com/Atlas3DSS/unlv-masters-thesis | 6-track living thesis (Anthropology/Linguistics FERM, ML Systems, IR, PoliSci, Microeconomics, and Falsification/Prior-Update Log) uniting sparse global nogood skeletons with community-custodied local flat maps |
 | **`switchboard`** | https://github.com/Atlas3DSS/switchboard | Local multi-agent orchestration page and append-only project coordination |
 
 ## 2. Offline Verification Commands

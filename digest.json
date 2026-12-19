@@ -61,13 +61,13 @@
       "id": "L4",
       "title": "Consumer-Silicon Anti-Monopoly Proof Ladder",
       "path": "layers/L4_CONSUMER_SILICON_PROOF_LADDER.md",
-      "sha256": "8a1d1f633cc418656ed302755bc4074b0892ef6e2b5c57ade0e3852beac50b3d"
+      "sha256": "f3f267ed23a2573e68e8c8b028b04fca4637336cbbb295d7475f07c58e5e8c30"
     },
     {
       "id": "L5",
       "title": "Public Atlas3DSS Repository Graph & Offline Reproduction",
       "path": "layers/L5_REPO_GRAPH_AND_REPRODUCTION.md",
-      "sha256": "8b29e5bb11aca4f1e76a86eb8fbfd1b2e279604c1fa4fc3fafa9c57d3e721740"
+      "sha256": "b7f667bfda31dcbe61a6260079cc8f21c15e05faf2fe6eb690a3cfccecbd017f"
     }
   ],
   "documents": [

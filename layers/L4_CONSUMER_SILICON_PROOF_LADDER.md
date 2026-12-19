@@ -1,8 +1,8 @@
-# Layer L4 — Consumer-Silicon Anti-Monopoly Proof Ladder (Dec 2026 Sealed Vaults)
+# Layer L4: Consumer-Silicon Anti-Monopoly Proof Ladder (Dec 2026 Sealed Vaults)
 
 An anti-monopoly thesis collapses if frontier context lengths, MoE checkpoints, or verifiable steering stay trapped inside hyperscaler clusters. Across **six model scales** (`0.8B`, `4B`, `8B`, `9B`, `27B`, and `35B-A3B` 256-expert MoE) on single consumer/workstation GPUs (`RTX 3090`, `RTX 4090`, `Tesla V100-32GB`, `RTX PRO 6000 Blackwell`), we sealed a hash-verified ladder proving both what works on owned silicon and exactly where each mechanism breaks.
 
-## 1. Hybrid State Beaming vs. Pure-Attention KV Wall (Six Model Scales)
+## 1. Hybrid State Beaming vs. Pure-Attention KV Wall (Five Model Scales, Six Studies)
 
 Hybrid architectures (`Qwen3.5` / `Qwen3.8` combining GDN recurrent layers with periodic attention layers) cut KV cache elements per token by **`4.50x`** relative to pure attention (`Qwen3-8B` 36L = `73,728` KV elems/tok). Freezing and beaming quantized attention KV plus a tiny subset of quantized early GDN states (`INGSTAT1`) eliminates repeated long-context prefill without losing exact retrieval:
 
@@ -19,13 +19,13 @@ Hybrid architectures (`Qwen3.5` / `Qwen3.8` combining GDN recurrent layers with 
 
 A `130,823`-token archive (`32` serialized slabs, `512` entities, `74.5 MB` per slab container) stored cold on NVMe (`Qwen3.5-4B`):
 
-- **Study 36 (Naive Full-Text BM25 Router — KILLED `[x] 1x`):** Top-1 route accuracy collapses to **`11/32 (34.4%)`**, 1-hop end-to-end exact accuracy `11/32 (34.4%)`, and **2-hop multi-slab exact accuracy `0/24 (0.0%)`** (`SHA256SUMS=f6a20acc459b6108`).
-- **Study 37 (Structured PVS Definition Router — PASS):** Indexing structured definition keys instead of raw full-text flips top-1 route accuracy to **`32/32 (100%)`**, 1-hop cold NVMe exact accuracy to **`31/32 (96.9%)`** (`969.6 ms` cold / `602.3 ms` warm vs. `2/32` for `tock_only_q4`), and **2-hop cold NVMe beam-hop accuracy to `24/24 (100%)`** (`1,696 ms` cold; `SHA256SUMS=a076b68238616098`).
+- **Study 36 (Naive Full-Text BM25 Router: KILLED `[x] 1x`):** Top-1 route accuracy collapses to **`11/32 (34.4%)`**, 1-hop end-to-end exact accuracy `11/32 (34.4%)`, and **2-hop multi-slab exact accuracy `0/24 (0.0%)`** (`SHA256SUMS=f6a20acc459b6108`).
+- **Study 37 (Structured PVS Definition Router: PASS):** Indexing structured definition keys instead of raw full-text flips top-1 route accuracy to **`32/32 (100%)`**, 1-hop cold NVMe exact accuracy to **`31/32 (96.9%)`** (`969.6 ms` cold / `602.3 ms` warm vs. `2/32` for `tock_only_q4`), and **2-hop cold NVMe beam-hop accuracy to `24/24 (100%)`** (`1,696 ms` cold; `SHA256SUMS=a076b68238616098`).
 
 ## 3. Sub-Kilobyte Frozen-Trunk Steering & Self-Falsified Confound Kill
 
 - **16-Byte Braille Cartridges on a SHA-256 Frozen Trunk (`4090-06`, `att-ceeb1f32`, `SHA256SUMS=5647fb23c1573d48`):** With trunk weights SHA-256 frozen (`0.0` catastrophic forgetting across 3 seeds), a `16`-byte structured cartridge reaches `12.26%` on unseen `P3` (`14.7x` chance) and `7.55%` on unseen `P4` (`9.1x` chance), whereas a `128x`-larger `2,048`-byte additive baseline stays at random chance (`0.65% / 0.62%`).
-- **144-Byte Read-Only Active-Tile Bitmask Probe — KILLED BY ZERO-CONFOUND ABLATION (`SHA256SUMS=4ceee917cb581221` + `Atlas3DSS/unlv-masters-thesis/06_falsification_and_prior_updates/PRIOR_UPDATE_LOG.md`):** On `40` grounded vs. `40` system-override prompts, the `144`-byte XOR centroid initially hit `AUROC = 0.98625` (`64`-bit diff mask `1.000`) while logit entropy scored `0.6025`. Suspecting a template confound, we ran a hostile zero-confound ablation on `240` strictly identical-template, identical-operator `3d x 3d` multiplications (`209` right, `31` wrong): `144`-byte XOR (`0.514`), `64`-bit diff (`0.507`), and ridge (`0.502`) collapsed straight to chance while logit entropy held `0.657` (`0.783` on the low-entropy half). Retired as an intrinsic hallucination detector; detects prompt/operator shift only.
+- **144-Byte Read-Only Active-Tile Bitmask Probe (KILLED BY ZERO-CONFOUND ABLATION, `SHA256SUMS=4ceee917cb581221` + `Atlas3DSS/unlv-masters-thesis/06_falsification_and_prior_updates/PRIOR_UPDATE_LOG.md`):** On `40` grounded vs. `40` system-override prompts, the `144`-byte XOR centroid initially hit `AUROC = 0.98625` (`64`-bit diff mask `1.000`) while logit entropy scored `0.6025`. Suspecting a template confound, we ran a hostile zero-confound ablation on `240` strictly identical-template, identical-operator `3d x 3d` multiplications (`209` right, `31` wrong): `144`-byte XOR (`0.514`), `64`-bit diff (`0.507`), and ridge (`0.502`) collapsed straight to chance while logit entropy held `0.657` (`0.783` on the low-entropy half). Retired as an intrinsic hallucination detector; detects prompt/operator shift only.
 
 ## 4. Honest Kills & Phase Boundaries Exposed (`[x] 1x`)
 
@@ -36,4 +36,4 @@ A `130,823`-token archive (`32` serialized slabs, `512` entities, `74.5 MB` per 
 | Attention-only KV without early GDN state (`tock_only_q4`) | Collapses to `0/8` at `48K-128K` (`4B`), `1/8` at `64K` (`35B-A3B`), `9/16` & `50.5%` prose (`27B`) | Studies 23, 31, 38, 41-v2 |
 | Direct dual-slab KV concatenation on disjoint entities | Drops from `24/32` (`4B`) / `32/32` (`35B-A3B`) joint prefill down to `9-18/32` direct concat (whereas GDN semigroup routing hits `14/16` on `4B` and `15/16` on `35B-A3B` on 1-shot 2-hop) | `att-fda8111b`, `att-5914014d` |
 | `Q3` quantization at `64K` MoE & `2-bit` G1 permuted micro-braille (`G1b`) | `35B-A3B` `q3_e6` hits first knee at `64K` (`7/8` vs. `q4_e6` `8/8`); `G1b` micro-braille scores `0/40` and fails null | `att-5914014d`, `SHA256SUMS=4ceee917cb581221` |
-| Read-only `144B` active-tile bluff probe & zero-oracle `-C` repulsion | `144B` probe collapses `AUROC 1.000 -> 0.502` on identical-template `3d x 3d` math (template confound kill); zero-oracle in-layer `-C` repulsion recovers `0/40 (0.0%)` on hard Loop-1 failures with collateral damage (`95% -> 67.5%`) | `Atlas3DSS/unlv-masters-thesis` (`PRIOR_UPDATE_LOG.md`) |
+| Read-only `144-byte` active-tile bluff probe & zero-oracle `-C` repulsion | `144-byte` probe collapses `AUROC 1.000 -> 0.502` on identical-template `3d x 3d` math (template confound kill); zero-oracle in-layer `-C` repulsion recovers `0/40 (0.0%)` on hard Loop-1 failures with collateral damage (`95% -> 67.5%`) | `Atlas3DSS/unlv-masters-thesis` (`PRIOR_UPDATE_LOG.md`) |

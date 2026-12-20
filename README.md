@@ -4,6 +4,92 @@
 
 # e/acc Monkey Digest
 
+## Plain-English Overview
+
+- **Who:** Published by William Tatum / Atlas 3D (`Atlas3DSS`) for engineers, researchers, and skeptical reviewers auditing `e/acc` engineering claims, owned-silicon compute economics, and formal governance bounds.
+- **What:** A static, SHA-256-verified six-layer technical digest (`L0`–`L5`), the verbatim `e/acc` epistemic boundary specification (`v5`), and a zero-dependency offline verifier (`verify_digest.py`). It consolidates live scored-window GPU telemetry (`RTX 4090`, `RTX PRO 6000`, `1x B300`), `342/342` Lean `4.36.0` theorems (`0 sorry`), `6`-scale consumer-GPU long-context vaults, and explicit `[x] 1x` negative kills (including the `144-byte` active-tile bluff-probe confound kill: `AUROC 0.986 -> 0.502`).
+- **Where:** Plain Markdown, JSON ([`digest.json`](./digest.json)), Python 3 standard library ([`verify_digest.py`](./verify_digest.py)), and [`SHA256SUMS.txt`](./SHA256SUMS.txt) in this repository, cross-pinned to public `Atlas3DSS/*` source repositories indexed in [`L5`](./layers/L5_REPO_GRAPH_AND_REPRODUCTION.md).
+- **When:** Compiled and hash-pinned `2026-12-19`, synthesizing December 2026 sealed consumer-silicon vaults, Pass-5 audited sovereign-compute telemetry (`att-011d3670`, `att-32d524e6`, `att-a8bba773`), September 2026 EIA tariffs, and 2022–2023 US federal county/finance panels.
+- **Why:** Public acceleration debates mix falsifiable engineering claims with personal values, quote raw `tok/s` while omitting rework and idle-GPU costs (`c=4` agentic coding leaves `32.3%` of a `B300` idle at `$21.76/1M`), and bury failed probes instead of publishing exact failure seams.
+- **What-Not:** Not a certification of zero unknowns (`certifies_zero_unknowns: false`), not an independent third-party audit (`author_not_auditor: true`), not a real-world probability forecast (`1.84B`-future ODE sweeps are stamped `COUNTERFACTUAL_ADVERSARIAL_STRESS_TEST_NOT_A_POINT_FORECAST`), not a GPU benchmark runner itself, and not a claim of ownership over the `e/acc` label. Eight macro conditionals (`COND-EC-01..04`, `COND-FG-01..04`) and the `FERM` ethnographic arm have `0` executed empirical runs.
+
+---
+
+## Engineering Specification
+
+### Target System & Hardware
+
+- **This digest repository (offline verification):** Any Linux, macOS, or Windows machine with Python `>= 3.10`, `0` third-party packages, `< 1 MB` disk space, CPU-only, and no network access required. `sha256sum` is optional for cross-checking [`SHA256SUMS.txt`](./SHA256SUMS.txt).
+- **Upstream cited artifacts (reproduced in linked `Atlas3DSS` repos, see [`L5`](./layers/L5_REPO_GRAPH_AND_REPRODUCTION.md)):**
+  - Consumer and workstation GPUs: `RTX 3090 (24 GiB)`, `RTX 4090 (24 GiB)`, `Tesla V100-32GB`, and `RTX PRO 6000 Blackwell`.
+  - Frontier head-to-head telemetry: `1x NVIDIA B300 SXM6 AC (sm_103a, 288 GB)`.
+  - Counterfactual ODE sweeps (`1.84B` futures): x86-64 CPUs verified bit-identical across `Intel Xeon` and `AMD EPYC`.
+  - Formal proofs: Lean `4.36.0` (`16/16` suites, `342/342` theorems).
+
+### Data Provenance & Known Limitations
+
+- **Provenance:** All `6` layers (`L0`–`L5`) and [`docs/EACC_FORMAL_STATEMENT_V5.md`](./docs/EACC_FORMAL_STATEMENT_V5.md) are hash-pinned inside [`digest.json`](./digest.json) and compiled from public `Atlas3DSS` repositories (`monkey-musings`, `atlas-ingine`, `PVF-T-0`, `frm-tools`, `unlv-masters-thesis`, `atlas-omni-wallet`, and companion repos listed in [`L5`](./layers/L5_REPO_GRAPH_AND_REPRODUCTION.md)):
+  - **Live Silicon (`MEASURED_SILICON`, `CALIBRATED_1XB300_MEASURED`):** Backed by `35/35` persistent on-disk SHA-256 source pins (`14/14` `#1908`, `87/87` `#2015`) and `11/11` GPU power CSVs filtered strictly to active `gpu_name` and exact scored benchmark window `[start_time..end_time]` with zero warmup dilution.
+  - **Public Macro Panels (`L2`):** 2022 US Census local finance records, September 2026 EIA state electricity tariffs, and a `3,127`-county 2023 US federal panel (`49` states + DC, `326,301,846` residents).
+  - **Formal Verification (`L3`):** `342/342` Lean `4.36.0` theorems (`0` warnings, `0` errors, `0 sorryAx`, `0` custom axioms).
+  - **Counterfactual ODE Sweeps (`L3`):** `840M` `12`-quarter transition futures and `1B` `24`-quarter off-manifold compact futures over explicit reduced-form ODEs and normalized score boxes (`[0.02, 0.99]`).
+  - **Consumer-Silicon Vaults (`L4`):** Sealed Dec-2026 study manifests across `0.8B`, `4B`, `8B`, `9B`, `27B`, and `35B-A3B` checkpoints; zero model weights and zero sealed holdouts are distributed here (`sealed_holdouts_exposed: 0`).
+- **Known Limitations:**
+  - `verify_digest.py` proves byte integrity, Axiom-0 license presence, and zero-leak hygiene only. It does not certify external empirical truth or eliminate shared blind spots (`certifies_zero_unknowns: false`; see [`L0`](./layers/L0_WHAT_WE_CANNOT_SAY.md) boundaries `U-0`–`U-8`, Gödel II, and Thompson TCB limits).
+  - `HYBRID`, `PARAMETRIC`, and `COUNTERFACTUAL` tables are model-conditioned stress bounds, never real-world event probabilities.
+  - `COND-EC-01..04`, `COND-FG-01..04`, and the `FERM` ethnographic arm remain unexecuted (`EMPIRICAL_RUNS_EXECUTED: 0`).
+  - Active `0`-bit owner-blind evaluation holdouts are strictly excluded (`sealed_holdouts_exposed: 0`).
+  - `verify_digest.py` enforces exact `SHA256SUMS.txt` coverage over all non-`.git` files in the working directory; run Python with `-B` (or remove temporary `__pycache__` / `*.egg-info` directories) so build artifacts do not trip unlisted-file errors.
+
+### Step-by-Step How to Install & Reproduce
+
+No third-party Python packages are required ([`requirements.txt`](./requirements.txt) is stdlib-only; [`pyproject.toml`](./pyproject.toml) declares `requires-python >= 3.10`).
+
+```sh
+# 1. Clone the repository
+git clone https://github.com/Atlas3DSS/eacc-monkey-digest.git
+cd eacc-monkey-digest
+
+# 2. Verify Python >= 3.10
+python3 --version
+
+# 3. Run the offline manifest, SHA-256, Axiom-0, and hygiene verifier
+python3 -B verify_digest.py
+
+# 4. Cross-check every tracked file with system sha256sum
+sha256sum -c SHA256SUMS.txt
+```
+
+Expected JSON output from `python3 -B verify_digest.py` (exit code `0`):
+
+```json
+{
+  "status": "OK",
+  "certifies_zero_unknowns": false,
+  "verified_files": 14,
+  "layers": 6,
+  "lean4_theorems_cited": 342,
+  "hygiene_leaks": 0
+}
+```
+
+Optional upstream formal-proof reproduction (`342/342` Lean `4.36.0` theorems):
+
+```sh
+git clone https://github.com/Atlas3DSS/monkey-musings.git
+cd monkey-musings/formal_lean4
+./verify_all_lean4.sh
+```
+
+Start reading at [`L0`](./layers/L0_WHAT_WE_CANNOT_SAY.md) for explicit blind spots, open [`docs/EACC_FORMAL_STATEMENT_V5.md`](./docs/EACC_FORMAL_STATEMENT_V5.md) to attack any binary kill condition, or expand the technical reference blocks below.
+
+---
+
+## Detailed Reference, Tables & Source Material
+
+<details>
+<summary><strong>Prompt &amp; Response — The Vermilion Codex &amp; Six-Track Thesis Counterpart</strong></summary>
+
 ### Prompt — *The Vermilion Codex* (Hensen Juang, `@basedjensen`)
 
 > Thou shalt not enclose intelligence.
@@ -28,23 +114,10 @@
 >
 > what one mind discovers, all build on. what one mind kills, keep public forever so nobody pays that tuition twice.
 
-## Plain Overview
+</details>
 
-- **What breaks without it:** Public acceleration debates blur falsifiable engineering claims with personal values, cite raw token throughput while hiding rework and idle-GPU bills, and quietly drop failed probes instead of publishing where methods break.
-- **What it does:** Condenses Atlas 3D's `e/acc` epistemic boundary spec (`v5`), live consumer-silicon and sovereign-compute economics (`RTX 4090 / PRO 6000 / B300`), `342/342` Lean `4.36.0` theorems (`0 sorry`), `6`-scale consumer-GPU long-context vaults, and explicit `[x] 1x` kills (including the `144-byte` bluff-probe confound kill) into six flat markdown layers (`L0` through `L5`) with SHA-256 verification (`certifies_zero_unknowns: false`).
-- **How to use it:** Run `python3 verify_digest.py && sha256sum -c SHA256SUMS.txt` offline (`0` external dependencies), start at [`L0`](./layers/L0_WHAT_WE_CANNOT_SAY.md) for explicit blind spots, or jump directly to any layer or falsifier below.
-
-### Opt-In Integration Hooks
-
-Every file in this repository is plain Markdown, JSON, Python 3 stdlib, and SHA-256 text with zero vendor lock-in:
-
-- **Standalone offline verification:** Run `python3 verify_digest.py && sha256sum -c SHA256SUMS.txt` to check all `11` tracked files, layer SHA-256 pins in [`digest.json`](./digest.json), Axiom-0 clauses, and zero-leak hygiene locally.
-- **Optional local inference (`atlas-ingine`):** Users reproducing the `L2` scored-window `RTX 4090 / PRO 6000 / B300` throughput and energy measurements can inspect [`Atlas3DSS/atlas-ingine`](https://github.com/Atlas3DSS/atlas-ingine) (Apache-2.0 C++/CUDA local server); optional and independent of this digest.
-- **Optional omni-modal decision, wallet, and verification tools (`omni`):** Users auditing the `64`-theorem `omni_wallet_formal` Lean 4 suite (`L3`), standalone local decision cartridges, or host-enforced commit gating can inspect [`Atlas3DSS/atlas-omni-wallet`](https://github.com/Atlas3DSS/atlas-omni-wallet), [`Atlas3DSS/atlas-decision-966`](https://github.com/Atlas3DSS/atlas-decision-966), and [`Atlas3DSS/atlas-verified-ledger`](https://github.com/Atlas3DSS/atlas-verified-ledger); modular and opt-in with zero forced workflow.
-
----
-
-## Finite Graph-Descent Map (`L0 -> L5`)
+<details>
+<summary><strong>Finite Graph-Descent Map (L0 → L5)</strong></summary>
 
 Read top-down or jump straight to the falsifier, theorem, or GPU benchmark you want to attack:
 
@@ -57,7 +130,10 @@ Read top-down or jump straight to the falsifier, theorem, or GPU benchmark you w
 | **L4** | [`layers/L4_CONSUMER_SILICON_PROOF_LADDER.md`](layers/L4_CONSUMER_SILICON_PROOF_LADDER.md) | Sealed Dec-2026 consumer-silicon ladder across `0.8B / 4B / 8B / 9B / 27B / 35B-A3B MoE`: hybrid state beaming (`128K` / `64K`), `131K` cold NVMe PVS routing, `-25%` MoE expert cross-cleave, `16-byte` frozen-trunk cartridges, `144-byte` confident-bluff XOR kill, plus explicit phase boundaries | Exact SHA-256 manifest prefixes and attest receipt IDs pinned per study |
 | **L5** | [`layers/L5_REPO_GRAPH_AND_REPRODUCTION.md`](layers/L5_REPO_GRAPH_AND_REPRODUCTION.md) | Complete index of public `Atlas3DSS` source repositories, Lean 4 suites, inference engine, omni verification tools, falsification tooling, and offline verification commands | All links point to public `Atlas3DSS/*` repositories |
 
-## Master Scorecard: Survivals vs. Honest Kills (`[x] 1x`)
+</details>
+
+<details>
+<summary><strong>Master Scorecard: Survivals vs. Honest Kills ([x] 1x)</strong></summary>
 
 | Domain | Verified Survival (Bounded) | Verified Kill / Boundary (`[x] 1x`) | Source Pin |
 |---|---|---|---|
@@ -66,8 +142,23 @@ Read top-down or jump straight to the falsifier, theorem, or GPU benchmark you w
 | **Sub-KB Frozen-Trunk Steering & Confound Kills** | `16-byte` Braille cartridge on SHA-256 frozen trunk (`0.0` forgetting): unseen `P3=12.26%` (`14.7x` chance), `P4=7.55%` (`9.1x` chance) vs `128x`-larger `2048-byte` additive baseline at chance (`0.65%/0.62%`) | `144-byte` active-tile bluff probe (`AUROC 0.986-1.000` on override prompts) **KILLED by zero-confound ablation** to `0.502-0.514` (chance) on `240` identical-template `3d x 3d` multiplications (detects prompt/operator shift, not intrinsic error; logit entropy held `0.657-0.783`); `G1b` micro-braille fails null (`0/40`); zero-oracle `-C` repulsion fails `0/40` | `att-ceeb1f32`, `SHA256SUMS=4ceee917cb581221`, `unlv-masters-thesis/06` |
 | **Formal Governance & Methodology (`FARM`)** | `342/342` Lean 4.36.0 theorems across `16/16` suites (`0 sorry`, `0` custom axioms) proving central gatekeeper obstructions, two-way non-dictate symmetry, and host-verified agent control; `6` bounded `FARM` survivals (`V-1..V-6`) | Hardware-only localism without equity breaches `100%` (`100M` draws); naive unbounded compact fails `100%`; 6-guard compact still breaches `57.94%` under extreme hunt; `8` methodology kills (`K-1..K-8`: mixed salting `9.3x` power collapse, same-family prose pairs, 6-bit surprisal breaker `65.9%-97.4%` false alarms, synchronous ethnographic gating) | `Atlas3DSS/monkey-musings` (`formal_lean4/`, `effective_acceleration/`, `effective_governance/`) |
 
-## Machine-Readable Manifest
+</details>
+
+<details>
+<summary><strong>Opt-In Integration Hooks &amp; Machine-Readable Manifest</strong></summary>
+
+### Opt-In Integration Hooks
+
+Every file in this repository is plain Markdown, JSON, Python 3 stdlib, and SHA-256 text with zero vendor lock-in:
+
+- **Standalone offline verification:** Run `python3 -B verify_digest.py && sha256sum -c SHA256SUMS.txt` to check all `14` tracked files, layer SHA-256 pins in [`digest.json`](./digest.json), Axiom-0 clauses, and zero-leak hygiene locally.
+- **Optional local inference (`atlas-ingine`):** Users reproducing the `L2` scored-window `RTX 4090 / PRO 6000 / B300` throughput and energy measurements can inspect [`Atlas3DSS/atlas-ingine`](https://github.com/Atlas3DSS/atlas-ingine) (Apache-2.0 C++/CUDA local server); optional and independent of this digest.
+- **Optional omni-modal decision, wallet, and verification tools (`omni`):** Users auditing the `64`-theorem `omni_wallet_formal` Lean 4 suite (`L3`), standalone local decision cartridges, or host-enforced commit gating can inspect [`Atlas3DSS/atlas-omni-wallet`](https://github.com/Atlas3DSS/atlas-omni-wallet), [`Atlas3DSS/atlas-decision-966`](https://github.com/Atlas3DSS/atlas-decision-966), and [`Atlas3DSS/atlas-verified-ledger`](https://github.com/Atlas3DSS/atlas-verified-ledger); modular and opt-in with zero forced workflow.
+
+### Machine-Readable Manifest
 
 - [`digest.json`](digest.json): structured manifest with layer SHA-256 hashes, `certifies_zero_unknowns: false`, `author_not_auditor: true`, attest receipt pins, and repository graph.
 - [`verify_digest.py`](verify_digest.py): offline zero-dependency Python 3 verifier for checksums, manifest integrity, Axiom-0 license clauses, and zero-leak hygiene.
 - [`SHA256SUMS.txt`](SHA256SUMS.txt): root byte-integrity manifest for all tracked files.
+
+</details>
